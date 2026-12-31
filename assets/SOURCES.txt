@@ -1,0 +1,18 @@
+University identifiers used in the Education section
+
+The logo assets are unmodified Wikimedia Commons text-logo files, which Commons labels public domain as copyright matter. Universities may retain trademark rights and have their own brand-use guidelines. They are included only to identify the universities in the personal educational history, not to imply sponsorship or endorsement. Review institutional permissions before public deployment.
+
+ua.svg — University of Alabama
+https://commons.wikimedia.org/wiki/File:University_of_Alabama_logo.svg
+https://brand.ua.edu/logos/
+ou.svg — University of Oklahoma
+https://commons.wikimedia.org/wiki/File:University_of_Oklahoma_logo.svg
+https://ou.edu/brand/logos-and-wordmarks
+umn.svg — University of Minnesota
+https://commons.wikimedia.org/wiki/File:University_of_Minnesota_Logo.svg
+https://umarcomm.umn.edu/resources/logo-download
+
+HKUST is represented by plain text, not its official logo.
+https://logo.ust.hk/img/downloads/HKUST_Graphic_Identity_Usage_Guideline.pdf
+
+HKUST: user-supplied SVG (hkust.svg).
